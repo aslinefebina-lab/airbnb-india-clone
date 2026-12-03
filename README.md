@@ -1,16 +1,61 @@
-# React + Vite
+# Airbnb India – Frontend Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Airbnb-inspired accommodation listing website developed as part of my frontend development internship.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- Lucide React Icons
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive desktop and mobile layouts
+- Interactive navigation and search interface
+- Accommodation category filtering
+- Property listing cards with image sliders
+- Wishlist heart buttons
+- Price filter modal
+- Stays and Experiences navigation
+- Responsive footer and mobile navigation
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Start the development server
+
+```bash
+npm run dev
+```
+
+### 3. Open in browser
+
+Visit the local URL displayed in your terminal, usually `http://localhost:5173/`.
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── data/
+├── assets/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Disclaimer
+
+This is an educational frontend demonstration inspired by Airbnb. It is not affiliated with or endorsed by Airbnb. No real bookings or payments are supported.
+
+## Author
+
+Asline Hepzibah Febina J.
